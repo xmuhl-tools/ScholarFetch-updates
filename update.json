@@ -1,14 +1,14 @@
 {
   "product": "ScholarFetch",
-  "version": "1.1.0.7",
-  "build": 7,
-  "notes": "修复自动更新下载偶发挂死:下载停滞(代理低速拖曳)15秒无进展即自动换下一个下载源;下载过程显示源序号与实时进度,逐源尝试与失败原因写入日志。",
-  "asset": "ScholarFetch-1.1.0.7-win-x64.zip",
-  "sha256": "c6d903bb1a0beb19981cd952ed3613c399a263860d4775920063294d5f3db59e",
+  "version": "1.1.0.8",
+  "build": 8,
+  "notes": "界面全新改版：分区布局与微软雅黑字体，新增模型设置可添加/切换多个 OpenAI 兼容模型；勾选 PDF 转 Markdown 自动联动下载 PDF 版本；修复下载中断残留误判、付费墙恢复、慢速下载超时、核心筛选计数、自更新中文路径编码等可靠性问题。",
+  "asset": "ScholarFetch-1.1.0.8-win-x64.zip",
+  "sha256": "5676f30a9b9fa3ed7347afb3dc3d54d0a7e75e63c9ff8318d26e19afa76fecb3",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.7/ScholarFetch-1.1.0.7-win-x64.zip",
-    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.7/ScholarFetch-1.1.0.7-win-x64.zip",
-    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.7/ScholarFetch-1.1.0.7-win-x64.zip"
+    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip",
+    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip",
+    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip"
   ],
-  "size": 5568020
+  "size": 5791788
 }
