@@ -1,14 +1,14 @@
 {
   "product": "ScholarFetch",
-  "version": "1.1.0.8",
-  "build": 8,
-  "notes": "界面全新改版：分区布局与微软雅黑字体，新增模型设置可添加/切换多个 OpenAI 兼容模型；勾选 PDF 转 Markdown 自动联动下载 PDF 版本；修复下载中断残留误判、付费墙恢复、慢速下载超时、核心筛选计数、自更新中文路径编码等可靠性问题。",
-  "asset": "ScholarFetch-1.1.0.8-win-x64.zip",
-  "sha256": "5676f30a9b9fa3ed7347afb3dc3d54d0a7e75e63c9ff8318d26e19afa76fecb3",
+  "version": "1.1.0.14",
+  "build": 14,
+  "notes": "默认检索改按“主题”并支持 and/与 自动拆词；修复加载中途抢跑误判“0 条结果”、单页无页码框及核心筛选后勾选框消失导致误报；修复下载接管期连接中止误显“加载失败”并污染问题日志（仅限等下载接收期豁免 9 号连接中止）。已在本机学校 VPN 按“人机协同and教研 + 下载 PDF + 仅核心期刊 + 前 100 条”真机实测 12/12 PDF 全过、问题日志 0 新增误报。",
+  "asset": "ScholarFetch-1.1.0.14-win-x64.zip",
+  "sha256": "3c0b67a07e6c2d659834335364d8b33766eba3ef94a89986d89d98edf599bc2a",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip",
-    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip",
-    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.8/ScholarFetch-1.1.0.8-win-x64.zip"
+    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip",
+    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip",
+    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip"
   ],
-  "size": 5791788
+  "size": 5853991
 }
