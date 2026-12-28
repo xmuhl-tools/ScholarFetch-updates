@@ -1,14 +1,14 @@
 {
   "product": "ScholarFetch",
-  "version": "1.1.0.14",
-  "build": 14,
-  "notes": "默认检索改按“主题”并支持 and/与 自动拆词；修复加载中途抢跑误判“0 条结果”、单页无页码框及核心筛选后勾选框消失导致误报；修复下载接管期连接中止误显“加载失败”并污染问题日志（仅限等下载接收期豁免 9 号连接中止）。已在本机学校 VPN 按“人机协同and教研 + 下载 PDF + 仅核心期刊 + 前 100 条”真机实测 12/12 PDF 全过、问题日志 0 新增误报。",
-  "asset": "ScholarFetch-1.1.0.14-win-x64.zip",
-  "sha256": "3c0b67a07e6c2d659834335364d8b33766eba3ef94a89986d89d98edf599bc2a",
+  "version": "1.1.0.15",
+  "build": 15,
+  "notes": "新增「起始篇号」：填 21 会跳过前 20 篇，从第 21 篇开始下载，中断或完成验证后不用从头重下；超过检索总数会明确提示。下载间隔默认从 2 秒提高到 10 秒，界面「下载间隔」可选 3/5/8/10/15/20 秒或手输 1~120 秒。修正验证后的原列表恢复核对：条目指纹改用稳定字段，并忽略核心筛选勾选框状态变化，减少“无法确认原列表”误停。已在本机真机实测起始 6 下载 7 篇 PDF、起始 21 跨页跳过前 20 篇、起始 99 超总数提示，均通过；单测 592/0×2、布局 0 违规。",
+  "asset": "ScholarFetch-1.1.0.15-win-x64.zip",
+  "sha256": "79a1c137f0b378c361d661ea2af249bf0129b509c0f7236d88b95f6527688ae0",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip",
-    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip",
-    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.14/ScholarFetch-1.1.0.14-win-x64.zip"
+    "https://cdn.jsdelivr.net/gh/xmuhl-tools/ScholarFetch-updates@v1.1.0.15/ScholarFetch-1.1.0.15-win-x64.zip",
+    "https://ghfast.top/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.15/ScholarFetch-1.1.0.15-win-x64.zip",
+    "https://mirror.ghproxy.com/https://github.com/xmuhl-tools/ScholarFetch-updates/releases/download/v1.1.0.15/ScholarFetch-1.1.0.15-win-x64.zip"
   ],
-  "size": 5853991
+  "size": 5711527
 }
